@@ -21,7 +21,7 @@ Software Engineer II at JPMorganChase building AI infrastructure for 300,000+ em
 
 ---
 
-##  At JPMorganChase — Employee Experience
+## At JPMorganChase — Employee Experience
 
 - **APEX Service** — designed and shipped a high-throughput Spring Boot/Java API gateway serving **300,000+ employees**, putting the firm's AI products behind a single authenticated entry point
 - **Employee Assistant** — built the multi-agent orchestration layer for the firm's flagship assistant, where agents coordinate over internal APIs to finish tasks end-to-end, plus the Splunk dashboards that track its reliability
@@ -31,38 +31,65 @@ Software Engineer II at JPMorganChase building AI infrastructure for 300,000+ em
 
 ---
 
-##  Featured Projects
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### [ThePaulNetwork.com](https://thepaulnetwork.com)
-> Founder/Engineer · Next.js · TypeScript · React · Firebase · Stripe · Tailwind CSS
+**Founder/Engineer** · 2025
 
 Multi-tenant SaaS platform serving **10+ churches**, with complete data isolation per tenant through dedicated Firebase environments and service accounts — covering events, finances, and communication metrics.
 
-- 💳Custom Stripe payment gateway saving **$0.90 + 1.96% per transaction** and processing **$79K+ annually**
--  Digital child check-in with medical tracking for **500+ children**
+- Custom Stripe payment gateway saving **$0.90 + 1.96% per transaction** and processing **$79K+ annually**
+- Digital child check-in with medical tracking for **500+ children**
+
+`Next.js` `TypeScript` `React` `Firebase` `Stripe` `Tailwind CSS`
+
+</td>
+<td width="50%" valign="top">
 
 ### Polymarket Tennis Agent
-> Python · Claude API · ESPN live data feeds · Polymarket
+**Solo build** · 2026
 
 Autonomous LLM-driven trading agent that ingests live ESPN match data and evaluates Polymarket contracts in real time.
 
--  Every decision gated behind confidence thresholds and fallback logic
+- Every decision gated behind confidence thresholds and fallback logic
 - Paper-trading layer isolates agent reasoning from order placement for safe strategy iteration
 
+`Python` `Claude API` `ESPN live feeds` `Polymarket`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### Crypto Spot Execution & Backtesting System
-> Python · WebSockets · pandas · NumPy · Robinhood · Gemini
+**Solo build** · 2025
 
 Fully automated spot crypto trading system pairing WebSocket market data ingestion with continuous limit-order execution across Robinhood and Gemini (BTC/ETH/DOGE).
 
-- 📈 Backtesting on 1h bars, plus a paper-trading harness and live tests for rule-based trend-following strategies
-- 📊 SMA, EMA, RSI, and Bollinger Band indicators with analysis in pandas/NumPy
+- Backtesting on 1h bars, plus a paper-trading harness and live tests for rule-based trend-following strategies
+- SMA, EMA, RSI, and Bollinger Band indicators with analysis in pandas/NumPy
+
+`Python` `WebSockets` `pandas` `NumPy` `Robinhood` `Gemini`
+
+</td>
+<td width="50%" valign="top">
 
 ### [Sneekshot.com](https://sneekshot.com)
-> Founder/Engineer · Electron.js · Node.js · Puppeteer · Selenium · Python · Firebase
+**Founder/Engineer** · 2021
 
 Cross-platform desktop automation app orchestrating hybrid Puppeteer/Selenium workers with IPC-based Python integration, managing concurrent browser sessions across **6+ e-commerce platforms**.
 
--  Secure licensing backend with cloud configuration state management
+- Secure licensing backend with cloud configuration state management
+
+`Electron.js` `Node.js` `Puppeteer` `Selenium` `Python` `Firebase`
+
+</td>
+</tr>
+</table>
 
 > Most of my production work lives in private repos — the projects above are personal.
 
