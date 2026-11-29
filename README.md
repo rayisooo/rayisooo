@@ -21,7 +21,7 @@ Software Engineer II at JPMorganChase building AI infrastructure for 300,000+ em
 
 ---
 
-## 🏦 At JPMorganChase — Employee AI
+##  At JPMorganChase — Employee Experience
 
 - **APEX Service** — designed and shipped a high-throughput Spring Boot/Java API gateway serving **300,000+ employees**, putting the firm's AI products behind a single authenticated entry point
 - **Employee Assistant** — built the multi-agent orchestration layer for the firm's flagship assistant, where agents coordinate over internal APIs to finish tasks end-to-end, plus the Splunk dashboards that track its reliability
@@ -31,23 +31,23 @@ Software Engineer II at JPMorganChase building AI infrastructure for 300,000+ em
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### [ThePaulNetwork.com](https://thepaulnetwork.com)
 > Founder/Engineer · Next.js · TypeScript · React · Firebase · Stripe · Tailwind CSS
 
 Multi-tenant SaaS platform serving **10+ churches**, with complete data isolation per tenant through dedicated Firebase environments and service accounts — covering events, finances, and communication metrics.
 
-- 💳 Custom Stripe payment gateway saving **$0.90 + 1.96% per transaction** and processing **$79K+ annually**
-- 👶 Digital child check-in with medical tracking for **500+ children**
+- 💳Custom Stripe payment gateway saving **$0.90 + 1.96% per transaction** and processing **$79K+ annually**
+-  Digital child check-in with medical tracking for **500+ children**
 
 ### Polymarket Tennis Agent
 > Python · Claude API · ESPN live data feeds · Polymarket
 
 Autonomous LLM-driven trading agent that ingests live ESPN match data and evaluates Polymarket contracts in real time.
 
-- 🎯 Every decision gated behind confidence thresholds and fallback logic
-- 🧪 Paper-trading layer isolates agent reasoning from order placement for safe strategy iteration
+-  Every decision gated behind confidence thresholds and fallback logic
+- Paper-trading layer isolates agent reasoning from order placement for safe strategy iteration
 
 ### Crypto Spot Execution & Backtesting System
 > Python · WebSockets · pandas · NumPy · Robinhood · Gemini
@@ -62,7 +62,7 @@ Fully automated spot crypto trading system pairing WebSocket market data ingesti
 
 Cross-platform desktop automation app orchestrating hybrid Puppeteer/Selenium workers with IPC-based Python integration, managing concurrent browser sessions across **6+ e-commerce platforms**.
 
-- 🔐 Secure licensing backend with cloud configuration state management
+-  Secure licensing backend with cloud configuration state management
 
 > Most of my production work lives in private repos — the projects above are personal.
 
